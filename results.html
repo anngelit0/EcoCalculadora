@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Calculadora - Resultados</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Resultado de tu impacto energético</h1>
+
+        <div class="resultado-with-icon">
+            <div class="icon-box-result {{ nivel|lower }}">
+                <i class="fa-solid fa-chart-simple"></i>
+            </div>
+
+            <div class="resultado-text">
+                <h2>Impacto: {{ nivel }}</h2>
+                {% for reflexion in reflexiones %}
+                    <p>{{ reflexion }}</p>
+                {% endfor %}
+            </div>
+        </div>
+
+        <a href="/" class="volver">Volver al inicio</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* ---------------------------
+   Fuente global y body
+---------------------------- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f1f8e9; /* Fondo verde claro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* ---------------------------
+   Contenedor principal
+---------------------------- */
+.container {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+/* ---------------------------
+   Encabezados
+---------------------------- */
+h1 {
+    color: #2e7d32; /* Verde brillante */
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    color: #f9a825; /* Amarillo fuerte */
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.options-with-icon {
+    display: flex;
+    align-items: center; /* centra verticalmente icono y opciones */
+    gap: 20px;           /* espacio entre icono y opciones */
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.icon-box {
+    width: 100px;     
+    height: 180px;    
+    background-color: #f9a825;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-box i {
+    font-size: 3rem; 
+    color: white;
+}
+
+/* Botones de opciones uniformes */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    margin: 0.8rem 0;
+}
+
+ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 280px;      /* ancho más amplio para que el texto no se apachurre */
+    height: 50px;      
+    background-color: #81c784;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+}
+
+ul li a:hover {
+    background-color: #388e3c;
+    transform: translateY(-3px);
+}
+
+/* ---------------------------
+   Resultados
+---------------------------- */
+.resultado-with-icon {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.icon-box-result {
+    width: 100px;
+    height: 100px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-box-result i {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.resultado-text {
+    text-align: justify;
+}
+
+.resultado-text h2 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+.resultado-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* ---------------------------
+   Botón volver o iniciar
+---------------------------- */
+a.volver, a.start-btn {
+    display: inline-block;
+    background: #2e7d32; 
+    color: white;
+    text-decoration: none;
+    padding: 0.9rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.25s;
+    margin-top: 2rem;
+}
+
+a.volver:hover, a.start-btn:hover {
+    background: #1b4332;
+    transform: scale(1.05);
+}
+
+/* ---------------------------
+   Colores del icono de resultados según nivel de impacto
+---------------------------- */
+.icon-box-result.muy\ alto {
+    background-color: #d32f2f; 
+}
+
+.icon-box-result.alto {
+    background-color: #f57c00; 
+}
+
+.icon-box-result.medio {
+    background-color: #fbc02d; 
+}
+
+.icon-box-result.bajo {
+    background-color: #81c784; 
+}
+
+.icon-box-result.minimo {
+    background-color: #2e7d32; 
+}
